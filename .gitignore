@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+*.local
+coverage/
+*.tsbuildinfo
+/docs/Final_Project_Documentation.pdf
